@@ -6,7 +6,7 @@ body{font-family:"Libre Baskerville",Baskerville,Georgia,serif;font-size:17px;li
 .nav-list{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:0 28px}
 .nav-item{display:block;padding:12px 0;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#333;text-decoration:none}
 .nav-item.active{color:#a51c30;font-weight:bold}.breadcrumbs{display:none}
-.content{max-width:900px;margin:0;padding:36px 6vw 80px}
+.content{max-width:820px;margin:0 auto;padding:36px 24px 80px}
 .content h1{font-size:26px;font-weight:normal;color:#a51c30;margin-bottom:16px}
 .content h2{font-size:20px;font-weight:normal;margin:28px 0 8px}.content h3{font-size:17px}
 .content p{margin-bottom:16px}.content a{color:#a51c30}
