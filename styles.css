@@ -15,3 +15,8 @@ body{font-family:"Libre Baskerville",Baskerville,Georgia,serif;font-size:17px;li
 .job-duration,.award-details,.graduation-year{color:#777;font-size:14px;font-style:italic}
 .tech-skills{list-style:none;padding-left:0}.places-list{columns:3;padding-left:20px}
 @media(max-width:600px){.places-list{columns:1}}
+.sub-navigation{margin:0 6vw;padding:8px 0;border-bottom:1px solid #ddd;text-align:center}
+.sub-nav-list{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:0 28px}
+.sub-nav-item{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#a51c30;text-decoration:none}
+.sub-nav-item:hover{text-decoration:underline}
+.sub-nav-item.active{font-weight:bold;color:#333}
