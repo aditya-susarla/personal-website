@@ -4,7 +4,7 @@ PATTERN = re.compile(r'(<span class="stamp">)[^<]*(</span>)')
 changed = False
 for path in sorted(glob.glob("*.html")):
     date = subprocess.run(
-        ["git", "log", "-1", "--format=%cd", "--date=format-local:%-d %B %Y",
+        ["git", "log", "-1", "--format=%cd", "--date=format-local:%-d %b %Y",
          "--invert-grep", "--grep=Stamp last updated dates", "--", path],
         capture_output=True, text=True, check=True).stdout.strip()
     if not date:
