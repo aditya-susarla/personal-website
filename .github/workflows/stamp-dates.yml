@@ -1,0 +1,27 @@
+name: Stamp last updated dates
+
+on:
+  push:
+    branches: [main]
+    paths: ["*.html"]
+
+permissions:
+  contents: write
+
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Stamp each page with its last commit date
+        run: python3 .github/stamp_dates.py
+      - name: Commit changes
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Stamp last updated dates"
+            git push
+          fi
