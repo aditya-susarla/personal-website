@@ -29,3 +29,6 @@ em,i,cite,address{font-style:normal}
 .book{display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.4}
 .book img{width:49px;height:auto;flex:none;border:1px solid #ddd}
 .content .book-grid{padding-left:0;margin-left:0}
+.top-books{list-style:none;padding:0;margin:0 0 20px}.top-books .book{margin-bottom:16px;font-size:17px}.top-books .cover{width:64px;height:auto;flex:none;border:1px solid #ddd}
+ol.top-books{counter-reset:n}
+ol.top-books .book::before{counter-increment:n;content:counter(n) ".";width:20px;flex:none;font-size:17px}
