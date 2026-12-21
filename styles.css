@@ -37,3 +37,13 @@ ol.top-books .book::before{counter-increment:n;content:counter(n) ".";width:20px
 .section-rule{border:0;border-top:1px solid #ccc;margin:36px 0 0}
 .certificate{display:block;width:320px;max-width:100%;height:auto;margin:12px 0 0;border:1px solid #ddd}
 .pic-link{flex:none;display:block;line-height:0}
+@media(max-width:600px){
+.home{flex-direction:column-reverse;align-items:center;gap:16px}
+.home h1{text-align:center}
+.nav-list{gap:0 16px}
+.nav-item{font-size:13px;letter-spacing:.04em;padding:10px 0}
+.sub-nav-list{gap:0 16px}
+.sub-nav-item{font-size:12px;letter-spacing:.04em}
+.website-title h1{font-size:34px}
+.updated{padding:0 24px}
+}
